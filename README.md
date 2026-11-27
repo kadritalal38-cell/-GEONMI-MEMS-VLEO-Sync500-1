@@ -1,7 +1,7 @@
 
 
 
-# 🛰️ VLEO Hybrid Swarm GNC Architecture (v5.2)
+# 🛰️ VLEO Hybrid Swarm GNC Architecture (v9.9)
 
 <img width="1920" height="1280" alt="Image" src="https://github.com/user-attachments/assets/274a3d1e-0549-4fe2-9500-eb52934051f3" />
 <img width="1920" height="1280" alt="Image" src="https://github.com/user-attachments/assets/8fb23fb3-a997-4f3f-8fee-1f59eba32e1a" />
@@ -55,6 +55,9 @@ This repository serves as the public documentation and interface portal for an a
 
 ### Verification Output Evidence
 
+
+<img width="720" height="1260" alt="Screenshot_٢٠٢٦١١٢٨-٠٠٥٦٠٩_Gallery" src="https://github.com/user-attachments/assets/be9ddc8a-2884-403e-832e-1811409d0ff4" />
+<img width="684" height="495" alt="Screenshot_٢٠٢٦١١٢٨-٠٠٥٠٥٤_Gallery" src="https://github.com/user-attachments/assets/e73e4f59-75df-465e-b8c5-0f6f2a1fd24c" />
 
 ## 📁 Repository Structure & Confidentiality Status
 
