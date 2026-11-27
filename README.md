@@ -1,12 +1,9 @@
 
 
 
-# 🛰️ VLEO Hybrid Swarm GNC Architecture (v9.9)
+# VLEO Hybrid Swarm GNC Architecture (v9.9)
 
-<img width="1920" height="1280" alt="Image" src="https://github.com/user-attachments/assets/274a3d1e-0549-4fe2-9500-eb52934051f3" />
-<img width="1920" height="1280" alt="Image" src="https://github.com/user-attachments/assets/8fb23fb3-a997-4f3f-8fee-1f59eba32e1a" />
-<img width="1408" height="768" alt="Image" src="https://github.com/user-attachments/assets/09b63bd5-7972-4d02-8104-6b4ccd6c095c" />
-<p align="center">
+<img width="641" height="321" alt="Screenshot_٢٠٢٦١١٢٨-٠١٠٣٥٣_Gallery" src="https://github.com/user-attachments/assets/0ee21912-9702-477d-aea3-0d9cb3b2aa21" />
   <img src="https://img.shields.io/badge/Status-HIL%20Flight%20Ready-blue?style=for-the-badge&logo=rocket" alt="HIL Ready">
   <img src="https://img.shields.io/badge/Architecture-Zero--Heap%20%7C%20ASIL--D-success?style=for-the-badge&logo=cplusplus" alt="ASIL-D">
   <img src="https://img.shields.io/badge/Class-500g%20PocketQube-orange?style=for-the-badge&logo=satellites" alt="500g Class">
@@ -22,7 +19,7 @@ Disclaimer: All financial figures provided herein are purely hypothetical, estim
 
 ---
 
-## 🚀 Executive Summary & Mission Profile
+## Executive Summary & Mission Profile
 **Project Codename:** Ultimate Hybrid ChipSat Swarm & VLEO GNC Suite  
 **Primary Application:** **Commercial & Civilian Space Operations** (Earth Observation, High-Resolution Telecommunications, and Environmental Monitoring in Very Low Earth Orbit).  
 **Lead Inventor & Architect:** **Mohamed Talal Kadri**  
@@ -32,7 +29,7 @@ This repository serves as the public documentation and interface portal for an a
 
 ---
 
-## 🛠️ Core Engineering Features
+## Core Engineering Features
 
 * **Zero-Heap Memory Allocation:** Fully deterministic execution designed to eliminate memory fragmentation and guarantee predictable real-time performance on microcontrollers.
 * **Cache-Line Optimized Architecture:** Data structures strictly aligned for modern multi-core embedded processors to maximize throughput and minimize latency.
@@ -42,7 +39,7 @@ This repository serves as the public documentation and interface portal for an a
 
 ---
 
-## 📊 Technical Verification & Stress-Test Benchmarks (v9.9)
+## Technical Verification & Stress-Test Benchmarks (v9.9)
 
 **Verification Scope Note:** To strictly preserve source-code confidentiality, these benchmarks were executed on an isolated, functionally equivalent surrogate simulation model replicating the exact mathematical solvers, static memory bounds, and fault-handling architecture of the proprietary flight core.
 
@@ -59,7 +56,7 @@ This repository serves as the public documentation and interface portal for an a
 <img width="720" height="1260" alt="Screenshot_٢٠٢٦١١٢٨-٠٠٥٦٠٩_Gallery" src="https://github.com/user-attachments/assets/be9ddc8a-2884-403e-832e-1811409d0ff4" />
 <img width="684" height="495" alt="Screenshot_٢٠٢٦١١٢٨-٠٠٥٠٥٤_Gallery" src="https://github.com/user-attachments/assets/e73e4f59-75df-465e-b8c5-0f6f2a1fd24c" />
 
-## 📁 Repository Structure & Confidentiality Status
+## Repository Structure & Confidentiality Status
 
 > **NOTE:** **The core source code, proprietary algorithms, and core implementation files are strictly private, closed-source, and secured.** This public repository contains documentation and architectural overviews only.
 
@@ -70,7 +67,7 @@ This repository serves as the public documentation and interface portal for an a
 
 ---
 
-## 📞 Ownership & Contact
+##  Ownership & Contact
 * **Sole Owner & Inventor:** **Mohamed Talal Kadri**
 * **For Inquiries & Review (Email):**
 *  <‏‪talal.works38@gmail.com‬‏>
