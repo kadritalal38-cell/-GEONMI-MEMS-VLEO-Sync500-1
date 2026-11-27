@@ -5,8 +5,8 @@
 
 <img width="641" height="321" alt="Screenshot_٢٠٢٦١١٢٨-٠١٠٣٥٣_Gallery" src="https://github.com/user-attachments/assets/0ee21912-9702-477d-aea3-0d9cb3b2aa21" />
   <img src="https://img.shields.io/badge/Status-HIL%20Flight%20Ready-blue?style=for-the-badge&logo=rocket" alt="HIL Ready">
-  <img src="https://img.shields.io/badge/Architecture-Zero--Heap%20%7C%20 ![Space-Standard](https://shields.io)
- --D-success?style=for-the-badge&logo=cplusplus" alt="ASIL-D">
+  <img src="https://img.shields.io/badge/Architecture-Zero--Heap Space-Standard (https://shields.io)
+ --D-success?style=for-the-badge&logo=cplusplus" alt=
   <img src="https://img.shields.io/badge/Class-500g%20PocketQube-orange?style=for-the-badge&logo=satellites" alt="500g Class">
   <img src="https://img.shields.io/badge/Application-Commercial%20Civilian-informational?style=for-the-badge&logo=earth" alt="Civilian">
 </p>
