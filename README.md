@@ -60,8 +60,8 @@ This repository serves as the public documentation and interface portal for an a
 ### Verification Output Evidence
 
 
-<img width="1324" height="696" alt="image_7f4ee116" src="https://github.com/user-attachments/assets/ec98c525-dbc2-47ab-aab5-15d2c26635a0" />
 
+<img width="677" height="379" alt="Screenshot_٢٠٢٦١١٣٠-١٢٠٦٣٣_Gallery" src="https://github.com/user-attachments/assets/ddf74aa9-f352-4f4e-8130-b3ba649eccc0" />
 
 <img width="685" height="897" alt="Screenshot_٢٠٢٦١١٣٠-٠١١٠٠٨_Gallery" src="https://github.com/user-attachments/assets/f1592e7b-5830-4534-ae2c-91515d34ae04" />
 
