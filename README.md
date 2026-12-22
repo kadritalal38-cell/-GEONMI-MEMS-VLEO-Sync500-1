@@ -1,4 +1,7 @@
 # GEONMI-MEMS VLEO1-Sync500 — Hybrid Swarm GNC Architecture (v9.9)
+---
+<img width="699" height="358" alt="Screenshot_٢٠٢٦١٢٢٢-١٥٢٣٥١_Chrome" src="https://github.com/user-attachments/assets/c0322435-d64c-46cd-904b-4a7f111f3a90" />
+---
 
 ![Architecture Status](https://shields.io)
 ![Language](https://shields.io)
